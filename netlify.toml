@@ -15,3 +15,13 @@
   from = "/categories/*"
   to = "/posts/"
   status = 301
+
+[[redirects]]
+  from = "/images/resume.pdf"
+  to = "/files/resume.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/static/resume.pdf"
+  to = "/files/resume.pdf"
+  status = 301
