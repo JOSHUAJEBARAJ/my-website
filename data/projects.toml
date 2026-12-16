@@ -7,11 +7,19 @@
   featured = true
 
 [[items]]
+  name = "AgentPlane"
+  type = "Go · AI infrastructure"
+  description = "A durable AI agent execution platform built in Go with Temporal workflows and isolated Docker workspaces. Combines tool-driven execution, concurrency controls, persistent artifacts, and observability with Prometheus, Grafana, and OpenTelemetry."
+  url = "https://github.com/JOSHUAJEBARAJ/agent-plane"
+  number = "02"
+  featured = true
+
+[[items]]
   name = "GCP Enum"
   type = "Go · Security tooling"
   description = "A concurrent Go tool for discovering Google Cloud Storage buckets during reconnaissance. Supports keyword and wordlist-based enumeration; checks bucket existence rather than permissions."
   url = "https://github.com/JOSHUAJEBARAJ/gcp-enum"
-  number = "02"
+  number = "03"
   featured = true
 
 [[items]]
@@ -19,7 +27,7 @@
   type = "Cloud security · Research"
   description = "Research cataloging GCP resources that accept allUsers or allAuthenticatedUsers IAM members, helping security teams identify resources that may be exposed publicly."
   url = "https://github.com/JOSHUAJEBARAJ/gcp_exposable_resources"
-  number = "04"
+  number = "05"
   featured = false
 
 [[items]]
@@ -27,7 +35,7 @@
   type = "Container security · Developer tooling"
   description = "A Claude Code tool for finding security misconfigurations in Dockerfiles and Kubernetes manifests without extra scanners or services."
   url = "https://github.com/JOSHUAJEBARAJ/container-posture"
-  number = "03"
+  number = "04"
   featured = true
 
 [[items]]
@@ -35,7 +43,7 @@
   type = "Observability · Python"
   description = "A macOS Screen Time collector and VS Code extension that send app and project usage signals to SigNoz."
   url = "/posts/signoz-hackthon/"
-  number = "05"
+  number = "06"
   featured = false
 
 [[items]]
@@ -43,5 +51,5 @@
   type = "Kubernetes · Automation"
   description = "A custom Kubernetes operator that builds a portfolio website from a Kubernetes custom resource."
   url = "https://github.com/JOSHUAJEBARAJ/resume-operator"
-  number = "06"
+  number = "07"
   featured = false
